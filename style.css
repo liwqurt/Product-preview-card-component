@@ -1,0 +1,149 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Montserrat', sans-serif;
+  font-family: "Fraunces", serif;
+}
+
+
+
+body{
+    background-color: hsl(30, 38%, 92%);;
+}
+
+.container{
+  border-radius: 8px;
+  margin: 150px;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-left: 29%;
+  margin-right: 29%;
+  align-self: center;
+
+}
+.card{
+  width: auto;
+  max-width: 1440px;
+  height: 400px;
+  margin-bottom: 12%;
+  display: flex;
+}
+
+.left{
+  width: 60%;
+    height: 100%;}
+
+.left img{
+  border-top-left-radius: 8px;
+  border-bottom-left-radius: 8px;
+  height:484px;
+  object-fit:contain;
+}
+
+
+
+.right{
+  width: 40%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  margin-left: -50px;
+  padding: 0;
+}
+
+.text{
+
+}
+
+h2{
+  color: hsl(228, 12%, 48%);
+  font-family: 'Montserrat', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing:5px;
+  margin-top:  20px;
+  padding: 5px;
+}
+
+h1{
+  color: hsl(212, 21%, 14%);
+  font-family: "Fraunces", serif;
+  padding: 5px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  letter-spacing: 1.3px;
+}
+
+.okay{
+  color: hsl(228, 12%, 48%);
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  font-weight: 510;
+  letter-spacing: 0.4px;
+  padding: 5px;
+  line-height: 1.6 ;
+  margin-bottom: 13px;
+}
+
+
+.money{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.new{
+  color: hsl(158, 36%, 37%);
+  font-family: "Fraunces", serif;
+  padding: 5px;
+  font-weight: bold;
+  font-size: 30px;
+
+}
+
+.old{
+  color: hsl(228, 12%, 48%);
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  font-weight: 510;
+  padding: 5px;
+  line-height: 1.6;
+  margin-bottom: 15px;
+  margin-top: 10px;
+  margin-right: 65px;
+  text-decoration: line-through;
+}
+
+
+.button{
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 50px; 
+  width: 100%;
+  align-content: flex-end;
+  background-color: hsl(158, 36%, 37%);
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.button p{
+  color: hsl(0, 0%, 100%);
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 5px;
+}
+
+.button:hover{
+  background-color: hsl(158, 42%, 18%);
+}
